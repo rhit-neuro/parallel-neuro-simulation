@@ -10,3 +10,15 @@ CTestTestfile.cmake
 CPlusPlusCmakeTemplate.cbp
 DartConfiguration.tcl
 cmake-build-debug
+
+# Track A C++ sim repos — build-artifact ignore (CLEANUP.md §4.2)
+/build/
+*.o
+*.a
+*.so
+*.elf
+# large generated boot images (regenerate from buildroot)
+resources/*.ext2
+resources/bbl
+# NOTE: resources/*.csv are checked-in INPUT fixtures — intentionally NOT ignored.
+# Simulation OUTPUT csv live under build/ and are covered by /build/ above.
